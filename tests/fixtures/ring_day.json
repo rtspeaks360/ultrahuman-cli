@@ -1,0 +1,3839 @@
+{
+  "status": 200,
+  "error": null,
+  "data": {
+    "metric_data": [
+      {
+        "type": "hr",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Heart Rate",
+          "values": [
+            {
+              "value": 126,
+              "timestamp": 1705278763
+            },
+            {
+              "value": 59,
+              "timestamp": 1705279123
+            },
+            {
+              "value": 48,
+              "timestamp": 1705279483
+            },
+            {
+              "value": 80,
+              "timestamp": 1705279843
+            },
+            {
+              "value": 76,
+              "timestamp": 1705280203
+            },
+            {
+              "value": 73,
+              "timestamp": 1705280563
+            },
+            {
+              "value": 62,
+              "timestamp": 1705280923
+            },
+            {
+              "value": 58,
+              "timestamp": 1705281283
+            },
+            {
+              "value": 114,
+              "timestamp": 1705281643
+            },
+            {
+              "value": 56,
+              "timestamp": 1705282003
+            },
+            {
+              "value": 120,
+              "timestamp": 1705282363
+            },
+            {
+              "value": 99,
+              "timestamp": 1705282723
+            },
+            {
+              "value": 49,
+              "timestamp": 1705287403
+            },
+            {
+              "value": 48,
+              "timestamp": 1705287763
+            },
+            {
+              "value": 56,
+              "timestamp": 1705288123
+            },
+            {
+              "value": 72,
+              "timestamp": 1705288483
+            },
+            {
+              "value": 74,
+              "timestamp": 1705288843
+            },
+            {
+              "value": 109,
+              "timestamp": 1705289203
+            },
+            {
+              "value": 122,
+              "timestamp": 1705289563
+            },
+            {
+              "value": 48,
+              "timestamp": 1705290142
+            },
+            {
+              "value": 116,
+              "timestamp": 1705290502
+            },
+            {
+              "value": 70,
+              "timestamp": 1705290862
+            },
+            {
+              "value": 128,
+              "timestamp": 1705291222
+            },
+            {
+              "value": 114,
+              "timestamp": 1705291582
+            },
+            {
+              "value": 98,
+              "timestamp": 1705291942
+            },
+            {
+              "value": 73,
+              "timestamp": 1705292302
+            },
+            {
+              "value": 102,
+              "timestamp": 1705292662
+            },
+            {
+              "value": 120,
+              "timestamp": 1705293860
+            },
+            {
+              "value": 80,
+              "timestamp": 1705294220
+            },
+            {
+              "value": 45,
+              "timestamp": 1705294580
+            },
+            {
+              "value": 65,
+              "timestamp": 1705294940
+            },
+            {
+              "value": 99,
+              "timestamp": 1705295300
+            },
+            {
+              "value": 88,
+              "timestamp": 1705295660
+            },
+            {
+              "value": 80,
+              "timestamp": 1705296020
+            },
+            {
+              "value": 64,
+              "timestamp": 1705296380
+            },
+            {
+              "value": 72,
+              "timestamp": 1705296923
+            },
+            {
+              "value": 88,
+              "timestamp": 1705297283
+            },
+            {
+              "value": 58,
+              "timestamp": 1705297643
+            },
+            {
+              "value": 56,
+              "timestamp": 1705298003
+            },
+            {
+              "value": 93,
+              "timestamp": 1705298363
+            },
+            {
+              "value": 57,
+              "timestamp": 1705298723
+            },
+            {
+              "value": 90,
+              "timestamp": 1705299083
+            },
+            {
+              "value": 89,
+              "timestamp": 1705299443
+            },
+            {
+              "value": 122,
+              "timestamp": 1705299803
+            },
+            {
+              "value": 78,
+              "timestamp": 1705300163
+            },
+            {
+              "value": 50,
+              "timestamp": 1705300647
+            },
+            {
+              "value": 103,
+              "timestamp": 1705301007
+            },
+            {
+              "value": 113,
+              "timestamp": 1705301367
+            },
+            {
+              "value": 60,
+              "timestamp": 1705301727
+            },
+            {
+              "value": 93,
+              "timestamp": 1705302087
+            },
+            {
+              "value": 55,
+              "timestamp": 1705302447
+            },
+            {
+              "value": 115,
+              "timestamp": 1705302807
+            },
+            {
+              "value": 82,
+              "timestamp": 1705303242
+            },
+            {
+              "value": 125,
+              "timestamp": 1705303602
+            },
+            {
+              "value": 124,
+              "timestamp": 1705303962
+            },
+            {
+              "value": 91,
+              "timestamp": 1705304322
+            },
+            {
+              "value": 118,
+              "timestamp": 1705304682
+            },
+            {
+              "value": 69,
+              "timestamp": 1705305042
+            },
+            {
+              "value": 53,
+              "timestamp": 1705305402
+            },
+            {
+              "value": 50,
+              "timestamp": 1705305868
+            },
+            {
+              "value": 129,
+              "timestamp": 1705306227
+            },
+            {
+              "value": 74,
+              "timestamp": 1705306587
+            },
+            {
+              "value": 82,
+              "timestamp": 1705306947
+            },
+            {
+              "value": 55,
+              "timestamp": 1705307307
+            },
+            {
+              "value": 74,
+              "timestamp": 1705307667
+            },
+            {
+              "value": 57,
+              "timestamp": 1705308027
+            },
+            {
+              "value": 93,
+              "timestamp": 1705308387
+            },
+            {
+              "value": 80,
+              "timestamp": 1705308747
+            },
+            {
+              "value": 103,
+              "timestamp": 1705309107
+            },
+            {
+              "value": 126,
+              "timestamp": 1705309467
+            },
+            {
+              "value": 91,
+              "timestamp": 1705309827
+            },
+            {
+              "value": 65,
+              "timestamp": 1705310187
+            },
+            {
+              "value": 92,
+              "timestamp": 1705310547
+            },
+            {
+              "value": 90,
+              "timestamp": 1705310907
+            },
+            {
+              "value": 71,
+              "timestamp": 1705311267
+            },
+            {
+              "value": 130,
+              "timestamp": 1705311627
+            },
+            {
+              "value": 79,
+              "timestamp": 1705311987
+            },
+            {
+              "value": 127,
+              "timestamp": 1705312347
+            },
+            {
+              "value": 54,
+              "timestamp": 1705312707
+            },
+            {
+              "value": 122,
+              "timestamp": 1705313067
+            },
+            {
+              "value": 126,
+              "timestamp": 1705313427
+            },
+            {
+              "value": 66,
+              "timestamp": 1705313787
+            },
+            {
+              "value": 113,
+              "timestamp": 1705314147
+            },
+            {
+              "value": 76,
+              "timestamp": 1705314507
+            },
+            {
+              "value": 65,
+              "timestamp": 1705314867
+            },
+            {
+              "value": 104,
+              "timestamp": 1705315227
+            },
+            {
+              "value": 93,
+              "timestamp": 1705315587
+            },
+            {
+              "value": 79,
+              "timestamp": 1705315947
+            },
+            {
+              "value": 126,
+              "timestamp": 1705316307
+            },
+            {
+              "value": 116,
+              "timestamp": 1705316667
+            },
+            {
+              "value": 73,
+              "timestamp": 1705317027
+            },
+            {
+              "value": 86,
+              "timestamp": 1705317387
+            },
+            {
+              "value": 52,
+              "timestamp": 1705317747
+            },
+            {
+              "value": 74,
+              "timestamp": 1705319907
+            },
+            {
+              "value": 49,
+              "timestamp": 1705320267
+            },
+            {
+              "value": 85,
+              "timestamp": 1705320627
+            },
+            {
+              "value": 96,
+              "timestamp": 1705320987
+            },
+            {
+              "value": 79,
+              "timestamp": 1705321347
+            },
+            {
+              "value": 53,
+              "timestamp": 1705321707
+            },
+            {
+              "value": 72,
+              "timestamp": 1705322067
+            },
+            {
+              "value": 117,
+              "timestamp": 1705322427
+            },
+            {
+              "value": 85,
+              "timestamp": 1705322787
+            },
+            {
+              "value": 72,
+              "timestamp": 1705323147
+            },
+            {
+              "value": 128,
+              "timestamp": 1705323507
+            }
+          ],
+          "last_reading": -72568721,
+          "unit": "BPM"
+        }
+      },
+      {
+        "type": "temp",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Skin Temperature",
+          "values": [
+            {
+              "value": 35.0,
+              "timestamp": 1705276938
+            },
+            {
+              "value": 37.31,
+              "timestamp": 1705277298
+            },
+            {
+              "value": 35.86,
+              "timestamp": 1705277658
+            },
+            {
+              "value": 32.86,
+              "timestamp": 1705278018
+            },
+            {
+              "value": 32.84,
+              "timestamp": 1705278378
+            },
+            {
+              "value": 37,
+              "timestamp": 1705278763
+            },
+            {
+              "value": 35.37,
+              "timestamp": 1705279123
+            },
+            {
+              "value": 33.58,
+              "timestamp": 1705279483
+            },
+            {
+              "value": 35.51,
+              "timestamp": 1705279843
+            },
+            {
+              "value": 37.39,
+              "timestamp": 1705280203
+            },
+            {
+              "value": 34.4,
+              "timestamp": 1705280563
+            },
+            {
+              "value": 33.32,
+              "timestamp": 1705280923
+            },
+            {
+              "value": 37.99,
+              "timestamp": 1705281283
+            },
+            {
+              "value": 35.06,
+              "timestamp": 1705281643
+            },
+            {
+              "value": 32.55,
+              "timestamp": 1705282003
+            },
+            {
+              "value": 32.28,
+              "timestamp": 1705282363
+            },
+            {
+              "value": 32.66,
+              "timestamp": 1705282723
+            },
+            {
+              "value": 35.76,
+              "timestamp": 1705283073
+            },
+            {
+              "value": 36.75,
+              "timestamp": 1705283418
+            },
+            {
+              "value": 34.53,
+              "timestamp": 1705283778
+            },
+            {
+              "value": 32.38,
+              "timestamp": 1705284138
+            },
+            {
+              "value": 34.29,
+              "timestamp": 1705284498
+            },
+            {
+              "value": 37.98,
+              "timestamp": 1705284858
+            },
+            {
+              "value": 35.17,
+              "timestamp": 1705285233
+            },
+            {
+              "value": 37.83,
+              "timestamp": 1705285578
+            },
+            {
+              "value": 37.16,
+              "timestamp": 1705285953
+            },
+            {
+              "value": 32.07,
+              "timestamp": 1705286313
+            },
+            {
+              "value": 36.32,
+              "timestamp": 1705286673
+            },
+            {
+              "value": 36.09,
+              "timestamp": 1705287033
+            },
+            {
+              "value": 35.22,
+              "timestamp": 1705287403
+            },
+            {
+              "value": 33.6,
+              "timestamp": 1705287763
+            },
+            {
+              "value": 35.85,
+              "timestamp": 1705288123
+            },
+            {
+              "value": 32.67,
+              "timestamp": 1705288483
+            },
+            {
+              "value": 34.61,
+              "timestamp": 1705288843
+            },
+            {
+              "value": 34.72,
+              "timestamp": 1705289203
+            },
+            {
+              "value": 37.72,
+              "timestamp": 1705289563
+            },
+            {
+              "value": 37.26,
+              "timestamp": 1705290142
+            },
+            {
+              "value": 33.58,
+              "timestamp": 1705290502
+            },
+            {
+              "value": 35.0,
+              "timestamp": 1705290862
+            },
+            {
+              "value": 33.07,
+              "timestamp": 1705291222
+            },
+            {
+              "value": 37.48,
+              "timestamp": 1705291582
+            },
+            {
+              "value": 37.22,
+              "timestamp": 1705291942
+            },
+            {
+              "value": 33.79,
+              "timestamp": 1705292302
+            },
+            {
+              "value": 35.83,
+              "timestamp": 1705292662
+            },
+            {
+              "value": 35.65,
+              "timestamp": 1705293860
+            },
+            {
+              "value": 33,
+              "timestamp": 1705294220
+            },
+            {
+              "value": 34.24,
+              "timestamp": 1705294580
+            },
+            {
+              "value": 32.97,
+              "timestamp": 1705294940
+            },
+            {
+              "value": 37.72,
+              "timestamp": 1705295300
+            },
+            {
+              "value": 37.53,
+              "timestamp": 1705295660
+            },
+            {
+              "value": 37.51,
+              "timestamp": 1705296020
+            },
+            {
+              "value": 35.59,
+              "timestamp": 1705296380
+            },
+            {
+              "value": 34.93,
+              "timestamp": 1705296923
+            },
+            {
+              "value": 32.67,
+              "timestamp": 1705297283
+            },
+            {
+              "value": 34.18,
+              "timestamp": 1705297643
+            },
+            {
+              "value": 37.91,
+              "timestamp": 1705298003
+            },
+            {
+              "value": 36.84,
+              "timestamp": 1705298363
+            },
+            {
+              "value": 33.44,
+              "timestamp": 1705298723
+            },
+            {
+              "value": 33.45,
+              "timestamp": 1705299083
+            },
+            {
+              "value": 35.4,
+              "timestamp": 1705299443
+            },
+            {
+              "value": 32.47,
+              "timestamp": 1705299803
+            },
+            {
+              "value": 36.39,
+              "timestamp": 1705300163
+            },
+            {
+              "value": 36.9,
+              "timestamp": 1705300647
+            },
+            {
+              "value": 37.87,
+              "timestamp": 1705301007
+            },
+            {
+              "value": 35.2,
+              "timestamp": 1705301367
+            },
+            {
+              "value": 32.75,
+              "timestamp": 1705301727
+            },
+            {
+              "value": 35.96,
+              "timestamp": 1705302087
+            },
+            {
+              "value": 37.68,
+              "timestamp": 1705302447
+            },
+            {
+              "value": 32.99,
+              "timestamp": 1705302807
+            },
+            {
+              "value": 35.17,
+              "timestamp": 1705303242
+            },
+            {
+              "value": 35.64,
+              "timestamp": 1705303602
+            },
+            {
+              "value": 37.79,
+              "timestamp": 1705303962
+            },
+            {
+              "value": 37.57,
+              "timestamp": 1705304322
+            },
+            {
+              "value": 36.53,
+              "timestamp": 1705304682
+            },
+            {
+              "value": 36.14,
+              "timestamp": 1705305042
+            },
+            {
+              "value": 36.28,
+              "timestamp": 1705305402
+            },
+            {
+              "value": 34.39,
+              "timestamp": 1705305868
+            },
+            {
+              "value": 36.03,
+              "timestamp": 1705306227
+            },
+            {
+              "value": 34.24,
+              "timestamp": 1705306587
+            },
+            {
+              "value": 37.4,
+              "timestamp": 1705306947
+            },
+            {
+              "value": 34.71,
+              "timestamp": 1705307307
+            },
+            {
+              "value": 33.49,
+              "timestamp": 1705307667
+            },
+            {
+              "value": 32.38,
+              "timestamp": 1705308027
+            },
+            {
+              "value": 32.13,
+              "timestamp": 1705308387
+            },
+            {
+              "value": 35.32,
+              "timestamp": 1705308747
+            },
+            {
+              "value": 35.53,
+              "timestamp": 1705309107
+            },
+            {
+              "value": 32.04,
+              "timestamp": 1705309467
+            },
+            {
+              "value": 36.25,
+              "timestamp": 1705309827
+            },
+            {
+              "value": 32.35,
+              "timestamp": 1705310187
+            },
+            {
+              "value": 32.4,
+              "timestamp": 1705310547
+            },
+            {
+              "value": 32.19,
+              "timestamp": 1705310907
+            },
+            {
+              "value": 33.98,
+              "timestamp": 1705311267
+            },
+            {
+              "value": 35.08,
+              "timestamp": 1705311627
+            },
+            {
+              "value": 33.67,
+              "timestamp": 1705311987
+            },
+            {
+              "value": 34.91,
+              "timestamp": 1705312347
+            },
+            {
+              "value": 35.24,
+              "timestamp": 1705312707
+            },
+            {
+              "value": 36.34,
+              "timestamp": 1705313067
+            },
+            {
+              "value": 37.29,
+              "timestamp": 1705313427
+            },
+            {
+              "value": 35.46,
+              "timestamp": 1705313787
+            },
+            {
+              "value": 33.46,
+              "timestamp": 1705314147
+            },
+            {
+              "value": 34.84,
+              "timestamp": 1705314507
+            },
+            {
+              "value": 34.44,
+              "timestamp": 1705314867
+            },
+            {
+              "value": 32.57,
+              "timestamp": 1705315227
+            },
+            {
+              "value": 35.95,
+              "timestamp": 1705315587
+            },
+            {
+              "value": 34.13,
+              "timestamp": 1705315947
+            },
+            {
+              "value": 34.47,
+              "timestamp": 1705316307
+            },
+            {
+              "value": 37.18,
+              "timestamp": 1705316667
+            },
+            {
+              "value": 32.33,
+              "timestamp": 1705317027
+            },
+            {
+              "value": 35.92,
+              "timestamp": 1705317387
+            },
+            {
+              "value": 35.88,
+              "timestamp": 1705317747
+            },
+            {
+              "value": 32.36,
+              "timestamp": 1705318082
+            },
+            {
+              "value": 36.37,
+              "timestamp": 1705318442
+            },
+            {
+              "value": 36.8,
+              "timestamp": 1705318802
+            },
+            {
+              "value": 32.66,
+              "timestamp": 1705319162
+            },
+            {
+              "value": 33.15,
+              "timestamp": 1705319522
+            },
+            {
+              "value": 35.22,
+              "timestamp": 1705319907
+            },
+            {
+              "value": 32.84,
+              "timestamp": 1705320267
+            },
+            {
+              "value": 33.1,
+              "timestamp": 1705320627
+            },
+            {
+              "value": 34.78,
+              "timestamp": 1705320987
+            },
+            {
+              "value": 37.25,
+              "timestamp": 1705321347
+            },
+            {
+              "value": 32.45,
+              "timestamp": 1705321707
+            },
+            {
+              "value": 36.85,
+              "timestamp": 1705322067
+            },
+            {
+              "value": 37.14,
+              "timestamp": 1705322427
+            },
+            {
+              "value": 32.59,
+              "timestamp": 1705322787
+            },
+            {
+              "value": 35.91,
+              "timestamp": 1705323147
+            },
+            {
+              "value": 35.24,
+              "timestamp": 1705323507
+            }
+          ],
+          "last_reading": -72568773,
+          "unit": "°C"
+        }
+      },
+      {
+        "type": "hrv",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "HRV",
+          "values": [
+            {
+              "value": 18,
+              "timestamp": 1705278763
+            },
+            {
+              "value": 38,
+              "timestamp": 1705279123
+            },
+            {
+              "value": 207,
+              "timestamp": 1705279483
+            },
+            {
+              "value": 75,
+              "timestamp": 1705279843
+            },
+            {
+              "value": 57,
+              "timestamp": 1705280203
+            },
+            {
+              "value": 119,
+              "timestamp": 1705280563
+            },
+            {
+              "value": 139,
+              "timestamp": 1705280923
+            },
+            {
+              "value": 138,
+              "timestamp": 1705281283
+            },
+            {
+              "value": 69,
+              "timestamp": 1705281643
+            },
+            {
+              "value": 117,
+              "timestamp": 1705287403
+            },
+            {
+              "value": 30,
+              "timestamp": 1705287763
+            },
+            {
+              "value": 57,
+              "timestamp": 1705288123
+            },
+            {
+              "value": 112,
+              "timestamp": 1705288483
+            },
+            {
+              "value": 15,
+              "timestamp": 1705288843
+            },
+            {
+              "value": 114,
+              "timestamp": 1705289203
+            },
+            {
+              "value": 82,
+              "timestamp": 1705289563
+            },
+            {
+              "value": 215,
+              "timestamp": 1705290142
+            },
+            {
+              "value": 215,
+              "timestamp": 1705290502
+            },
+            {
+              "value": 131,
+              "timestamp": 1705290862
+            },
+            {
+              "value": 88,
+              "timestamp": 1705291222
+            },
+            {
+              "value": 123,
+              "timestamp": 1705291582
+            },
+            {
+              "value": 193,
+              "timestamp": 1705291942
+            },
+            {
+              "value": 202,
+              "timestamp": 1705292302
+            },
+            {
+              "value": 215,
+              "timestamp": 1705292662
+            },
+            {
+              "value": 157,
+              "timestamp": 1705293860
+            },
+            {
+              "value": 184,
+              "timestamp": 1705294220
+            },
+            {
+              "value": 198,
+              "timestamp": 1705294580
+            },
+            {
+              "value": 139,
+              "timestamp": 1705294940
+            },
+            {
+              "value": 54,
+              "timestamp": 1705295300
+            },
+            {
+              "value": 63,
+              "timestamp": 1705295660
+            },
+            {
+              "value": 90,
+              "timestamp": 1705296020
+            },
+            {
+              "value": 70,
+              "timestamp": 1705296380
+            },
+            {
+              "value": 29,
+              "timestamp": 1705296923
+            },
+            {
+              "value": 163,
+              "timestamp": 1705297283
+            },
+            {
+              "value": 203,
+              "timestamp": 1705297643
+            },
+            {
+              "value": 153,
+              "timestamp": 1705298003
+            },
+            {
+              "value": 30,
+              "timestamp": 1705298363
+            },
+            {
+              "value": 206,
+              "timestamp": 1705298723
+            },
+            {
+              "value": 95,
+              "timestamp": 1705299083
+            },
+            {
+              "value": 29,
+              "timestamp": 1705299443
+            },
+            {
+              "value": 27,
+              "timestamp": 1705299803
+            },
+            {
+              "value": 164,
+              "timestamp": 1705300163
+            },
+            {
+              "value": 137,
+              "timestamp": 1705300647
+            },
+            {
+              "value": 143,
+              "timestamp": 1705301007
+            },
+            {
+              "value": 150,
+              "timestamp": 1705301367
+            },
+            {
+              "value": 55,
+              "timestamp": 1705301727
+            },
+            {
+              "value": 29,
+              "timestamp": 1705302087
+            },
+            {
+              "value": 145,
+              "timestamp": 1705302447
+            },
+            {
+              "value": 35,
+              "timestamp": 1705302807
+            },
+            {
+              "value": 62,
+              "timestamp": 1705303242
+            },
+            {
+              "value": 32,
+              "timestamp": 1705303602
+            },
+            {
+              "value": 167,
+              "timestamp": 1705303962
+            },
+            {
+              "value": 32,
+              "timestamp": 1705304322
+            },
+            {
+              "value": 187,
+              "timestamp": 1705304682
+            },
+            {
+              "value": 75,
+              "timestamp": 1705305042
+            },
+            {
+              "value": 118,
+              "timestamp": 1705305402
+            },
+            {
+              "value": 45,
+              "timestamp": 1705305868
+            },
+            {
+              "value": 160,
+              "timestamp": 1705306227
+            },
+            {
+              "value": 78,
+              "timestamp": 1705306587
+            },
+            {
+              "value": 163,
+              "timestamp": 1705306947
+            },
+            {
+              "value": 167,
+              "timestamp": 1705307307
+            },
+            {
+              "value": 25,
+              "timestamp": 1705307667
+            },
+            {
+              "value": 173,
+              "timestamp": 1705308027
+            },
+            {
+              "value": 35,
+              "timestamp": 1705308387
+            },
+            {
+              "value": 122,
+              "timestamp": 1705308747
+            },
+            {
+              "value": 183,
+              "timestamp": 1705309107
+            },
+            {
+              "value": 164,
+              "timestamp": 1705309467
+            },
+            {
+              "value": 159,
+              "timestamp": 1705309827
+            },
+            {
+              "value": 148,
+              "timestamp": 1705310187
+            },
+            {
+              "value": 95,
+              "timestamp": 1705310547
+            },
+            {
+              "value": 81,
+              "timestamp": 1705310907
+            },
+            {
+              "value": 67,
+              "timestamp": 1705311267
+            },
+            {
+              "value": 186,
+              "timestamp": 1705311627
+            },
+            {
+              "value": 198,
+              "timestamp": 1705311987
+            },
+            {
+              "value": 95,
+              "timestamp": 1705312347
+            },
+            {
+              "value": 76,
+              "timestamp": 1705312707
+            },
+            {
+              "value": 82,
+              "timestamp": 1705313067
+            },
+            {
+              "value": 116,
+              "timestamp": 1705313427
+            },
+            {
+              "value": 48,
+              "timestamp": 1705313787
+            },
+            {
+              "value": 186,
+              "timestamp": 1705314147
+            },
+            {
+              "value": 180,
+              "timestamp": 1705314507
+            },
+            {
+              "value": 91,
+              "timestamp": 1705314867
+            },
+            {
+              "value": 132,
+              "timestamp": 1705315227
+            },
+            {
+              "value": 95,
+              "timestamp": 1705322067
+            },
+            {
+              "value": 207,
+              "timestamp": 1705322427
+            },
+            {
+              "value": 33,
+              "timestamp": 1705322787
+            },
+            {
+              "value": 17,
+              "timestamp": 1705323147
+            },
+            {
+              "value": 132,
+              "timestamp": 1705323507
+            }
+          ],
+          "subtitle": "Average",
+          "avg": 80,
+          "trend_title": "+22",
+          "trend_direction": "positive"
+        }
+      },
+      {
+        "type": "steps",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "values": [
+            {
+              "value": 288,
+              "timestamp": 1705276938
+            },
+            {
+              "value": 51,
+              "timestamp": 1705277298
+            },
+            {
+              "value": 37,
+              "timestamp": 1705277658
+            },
+            {
+              "value": 275,
+              "timestamp": 1705278018
+            },
+            {
+              "value": 109,
+              "timestamp": 1705278378
+            },
+            {
+              "value": 259,
+              "timestamp": 1705278763
+            },
+            {
+              "value": 135,
+              "timestamp": 1705279123
+            },
+            {
+              "value": 67,
+              "timestamp": 1705279483
+            },
+            {
+              "value": 477,
+              "timestamp": 1705279843
+            },
+            {
+              "value": 178,
+              "timestamp": 1705280203
+            },
+            {
+              "value": 451,
+              "timestamp": 1705280563
+            },
+            {
+              "value": 35,
+              "timestamp": 1705280923
+            },
+            {
+              "value": 450,
+              "timestamp": 1705281283
+            },
+            {
+              "value": 125,
+              "timestamp": 1705281643
+            },
+            {
+              "value": 189,
+              "timestamp": 1705282003
+            },
+            {
+              "value": 145,
+              "timestamp": 1705282363
+            },
+            {
+              "value": 80,
+              "timestamp": 1705282723
+            },
+            {
+              "value": 224,
+              "timestamp": 1705283073
+            },
+            {
+              "value": 426,
+              "timestamp": 1705283418
+            },
+            {
+              "value": 278,
+              "timestamp": 1705283778
+            },
+            {
+              "value": 360,
+              "timestamp": 1705284138
+            },
+            {
+              "value": 154,
+              "timestamp": 1705284498
+            },
+            {
+              "value": 313,
+              "timestamp": 1705284858
+            },
+            {
+              "value": 413,
+              "timestamp": 1705285233
+            },
+            {
+              "value": 334,
+              "timestamp": 1705285578
+            },
+            {
+              "value": 270,
+              "timestamp": 1705285953
+            },
+            {
+              "value": 4,
+              "timestamp": 1705286313
+            },
+            {
+              "value": 341,
+              "timestamp": 1705286673
+            },
+            {
+              "value": 418,
+              "timestamp": 1705287033
+            },
+            {
+              "value": 283,
+              "timestamp": 1705287403
+            },
+            {
+              "value": 153,
+              "timestamp": 1705287763
+            },
+            {
+              "value": 477,
+              "timestamp": 1705288123
+            },
+            {
+              "value": 339,
+              "timestamp": 1705288483
+            },
+            {
+              "value": 53,
+              "timestamp": 1705288843
+            },
+            {
+              "value": 480,
+              "timestamp": 1705289203
+            },
+            {
+              "value": 449,
+              "timestamp": 1705289563
+            },
+            {
+              "value": 68,
+              "timestamp": 1705290142
+            },
+            {
+              "value": 135,
+              "timestamp": 1705290502
+            },
+            {
+              "value": 59,
+              "timestamp": 1705290862
+            },
+            {
+              "value": 455,
+              "timestamp": 1705291222
+            },
+            {
+              "value": 54,
+              "timestamp": 1705291582
+            },
+            {
+              "value": 380,
+              "timestamp": 1705291942
+            },
+            {
+              "value": 283,
+              "timestamp": 1705292302
+            },
+            {
+              "value": 79,
+              "timestamp": 1705292662
+            },
+            {
+              "value": 139,
+              "timestamp": 1705293860
+            },
+            {
+              "value": 144,
+              "timestamp": 1705294220
+            },
+            {
+              "value": 309,
+              "timestamp": 1705294580
+            },
+            {
+              "value": 107,
+              "timestamp": 1705294940
+            },
+            {
+              "value": 367,
+              "timestamp": 1705295300
+            },
+            {
+              "value": 175,
+              "timestamp": 1705295660
+            },
+            {
+              "value": 104,
+              "timestamp": 1705296020
+            },
+            {
+              "value": 351,
+              "timestamp": 1705296380
+            },
+            {
+              "value": 324,
+              "timestamp": 1705296923
+            },
+            {
+              "value": 436,
+              "timestamp": 1705297283
+            },
+            {
+              "value": 135,
+              "timestamp": 1705297643
+            },
+            {
+              "value": 258,
+              "timestamp": 1705298003
+            },
+            {
+              "value": 250,
+              "timestamp": 1705298363
+            },
+            {
+              "value": 128,
+              "timestamp": 1705298723
+            },
+            {
+              "value": 463,
+              "timestamp": 1705299083
+            },
+            {
+              "value": 464,
+              "timestamp": 1705299443
+            },
+            {
+              "value": 433,
+              "timestamp": 1705299803
+            },
+            {
+              "value": 26,
+              "timestamp": 1705300163
+            },
+            {
+              "value": 47,
+              "timestamp": 1705300647
+            },
+            {
+              "value": 324,
+              "timestamp": 1705301007
+            },
+            {
+              "value": 216,
+              "timestamp": 1705301367
+            },
+            {
+              "value": 424,
+              "timestamp": 1705301727
+            },
+            {
+              "value": 141,
+              "timestamp": 1705302087
+            },
+            {
+              "value": 22,
+              "timestamp": 1705302447
+            },
+            {
+              "value": 1,
+              "timestamp": 1705302807
+            },
+            {
+              "value": 170,
+              "timestamp": 1705303242
+            },
+            {
+              "value": 394,
+              "timestamp": 1705303602
+            },
+            {
+              "value": 66,
+              "timestamp": 1705303962
+            },
+            {
+              "value": 326,
+              "timestamp": 1705304322
+            },
+            {
+              "value": 134,
+              "timestamp": 1705304682
+            },
+            {
+              "value": 82,
+              "timestamp": 1705305042
+            },
+            {
+              "value": 379,
+              "timestamp": 1705305402
+            },
+            {
+              "value": 226,
+              "timestamp": 1705305868
+            },
+            {
+              "value": 282,
+              "timestamp": 1705306227
+            },
+            {
+              "value": 361,
+              "timestamp": 1705306587
+            },
+            {
+              "value": 218,
+              "timestamp": 1705306947
+            },
+            {
+              "value": 287,
+              "timestamp": 1705307307
+            },
+            {
+              "value": 4,
+              "timestamp": 1705307667
+            },
+            {
+              "value": 57,
+              "timestamp": 1705308027
+            },
+            {
+              "value": 38,
+              "timestamp": 1705308387
+            },
+            {
+              "value": 483,
+              "timestamp": 1705308747
+            },
+            {
+              "value": 452,
+              "timestamp": 1705309107
+            },
+            {
+              "value": 353,
+              "timestamp": 1705309467
+            },
+            {
+              "value": 462,
+              "timestamp": 1705309827
+            },
+            {
+              "value": 76,
+              "timestamp": 1705310187
+            },
+            {
+              "value": 279,
+              "timestamp": 1705310547
+            },
+            {
+              "value": 18,
+              "timestamp": 1705310907
+            },
+            {
+              "value": 427,
+              "timestamp": 1705311267
+            },
+            {
+              "value": 189,
+              "timestamp": 1705311627
+            },
+            {
+              "value": 298,
+              "timestamp": 1705311987
+            },
+            {
+              "value": 282,
+              "timestamp": 1705312347
+            },
+            {
+              "value": 75,
+              "timestamp": 1705312707
+            },
+            {
+              "value": 220,
+              "timestamp": 1705313067
+            },
+            {
+              "value": 65,
+              "timestamp": 1705313427
+            },
+            {
+              "value": 21,
+              "timestamp": 1705313787
+            },
+            {
+              "value": 157,
+              "timestamp": 1705314147
+            },
+            {
+              "value": 186,
+              "timestamp": 1705314507
+            },
+            {
+              "value": 460,
+              "timestamp": 1705314867
+            },
+            {
+              "value": 477,
+              "timestamp": 1705315227
+            },
+            {
+              "value": 407,
+              "timestamp": 1705315587
+            },
+            {
+              "value": 497,
+              "timestamp": 1705315947
+            },
+            {
+              "value": 440,
+              "timestamp": 1705316307
+            },
+            {
+              "value": 20,
+              "timestamp": 1705316667
+            },
+            {
+              "value": 460,
+              "timestamp": 1705317027
+            },
+            {
+              "value": 183,
+              "timestamp": 1705317387
+            },
+            {
+              "value": 107,
+              "timestamp": 1705317747
+            },
+            {
+              "value": 349,
+              "timestamp": 1705318082
+            },
+            {
+              "value": 127,
+              "timestamp": 1705318442
+            },
+            {
+              "value": 341,
+              "timestamp": 1705318802
+            },
+            {
+              "value": 52,
+              "timestamp": 1705319162
+            },
+            {
+              "value": 181,
+              "timestamp": 1705319522
+            },
+            {
+              "value": 399,
+              "timestamp": 1705319907
+            },
+            {
+              "value": 286,
+              "timestamp": 1705320267
+            },
+            {
+              "value": 452,
+              "timestamp": 1705320627
+            },
+            {
+              "value": 447,
+              "timestamp": 1705320987
+            },
+            {
+              "value": 208,
+              "timestamp": 1705321347
+            },
+            {
+              "value": 498,
+              "timestamp": 1705321707
+            },
+            {
+              "value": 317,
+              "timestamp": 1705322067
+            },
+            {
+              "value": 383,
+              "timestamp": 1705322427
+            },
+            {
+              "value": 79,
+              "timestamp": 1705322787
+            },
+            {
+              "value": 473,
+              "timestamp": 1705323147
+            },
+            {
+              "value": 476,
+              "timestamp": 1705323507
+            }
+          ],
+          "subtitle": "Average",
+          "total": 31,
+          "avg": 86.46,
+          "trend_title": "-5",
+          "trend_direction": "negative"
+        }
+      },
+      {
+        "type": "night_rhr",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Resting HR",
+          "values": [
+            {
+              "value": 23,
+              "timestamp": 1705276800
+            }
+          ],
+          "subtitle": "Sleep Time Average",
+          "avg": 53,
+          "trend_title": "-9",
+          "trend_direction": "positive"
+        }
+      },
+      {
+        "type": "avg_sleep_hrv",
+        "object": {
+          "value": 21,
+          "day_start_timestamp": 1705276800
+        }
+      },
+      {
+        "type": "Sleep",
+        "object": {
+          "bedtime_start": 1705289880,
+          "bedtime_end": 1705315860,
+          "quick_metrics": [
+            {
+              "title": "TIME IN BED",
+              "display_text": "7h 13m",
+              "unit": null,
+              "value": 23,
+              "deeplink": null,
+              "type": "time_in_bed",
+              "education_modal_deeplink": null,
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "time_in_bed"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "TOTAL SLEEP",
+              "unit": null,
+              "deeplink": "ultrahuman://quick_metric_details?type=total_sleep",
+              "type": "total_sleep",
+              "education_modal_deeplink": "ultrahuman://educationModal?id=total_sleep_sleep",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "total_sleep"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ],
+              "display_text": "6h 23m",
+              "value": 95,
+              "display_text_marked_up": "6<b><small>h</small></b> 23<b><small>m</small></b>"
+            },
+            {
+              "title": "EFFICIENCY",
+              "display_text": "88%",
+              "unit": null,
+              "value": 43,
+              "deeplink": "ultrahuman://quick_metric_details?type=sleep_efic",
+              "type": "sleep_efic",
+              "education_modal_deeplink": "ultrahuman://educationModal?id=sleep_efficiency_sleep",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "efficiency"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "AVG HEART RATE",
+              "display_text": "65",
+              "unit": "bpm",
+              "value": 53,
+              "deeplink": "ultrahuman://quick_metric_details?type=avg_hr",
+              "type": "avg_hr",
+              "education_modal_deeplink": null,
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "avg_heart_rate"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "AVG HRV",
+              "display_text": "86",
+              "unit": null,
+              "value": 86,
+              "deeplink": "ultrahuman://quick_metric_details?type=avg_hrv",
+              "type": "avg_hrv",
+              "education_modal_deeplink": null,
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "avg_hrv"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            }
+          ],
+          "quick_metrics_tiled": [
+            {
+              "title": "TOTAL SLEEP",
+              "value": "6<b><small>h</small></b> 23<b><small>m</small></b>",
+              "tag": "Good",
+              "tag_color": "E3CD77",
+              "deeplink": "ultrahuman://contributors?type=sleep_total_sleep_contributor&date=1777845600",
+              "trends_unit": "",
+              "trends_value": 95,
+              "type": "total_sleep"
+            },
+            {
+              "title": "TIME IN BED",
+              "value": "7<b><small>h</small></b> 13<b><small>m</small></b>",
+              "tag": "Optimal",
+              "tag_color": "00B984",
+              "deeplink": "ultrahuman://quick_metric_details?type=time_in_bed&date=1777845600",
+              "trends_unit": "",
+              "trends_value": 32,
+              "type": "time_in_bed"
+            },
+            {
+              "title": "RESTORATIVE SLEEP",
+              "value": "21<b><small>%</small></b>",
+              "tag": "Needs attention",
+              "tag_color": "F94264",
+              "deeplink": "ultrahuman://contributors?type=sleep_restoration_contributor&date=1777845600",
+              "trends_unit": "mins",
+              "trends_value": 26.68,
+              "type": "sleep_hr_factor"
+            },
+            {
+              "title": "HR DROP",
+              "value": "5:02<b><small>AM</small></b>",
+              "tag": "Optimal",
+              "tag_color": "00B984",
+              "deeplink": "ultrahuman://contributors?type=sleep_hr_factor&date=1777845600",
+              "trends_unit": "",
+              "trends_value": 90,
+              "type": "sleep_restoration_contributor"
+            }
+          ],
+          "sleep_stages": [
+            {
+              "title": "Deep Sleep",
+              "type": "deep_sleep",
+              "percentage": 14,
+              "stage_time_text": "1h 22m • 19%",
+              "stage_time": 49
+            },
+            {
+              "title": "Light Sleep",
+              "type": "light_sleep",
+              "percentage": 5,
+              "stage_time_text": "4h 24m • 61%",
+              "stage_time": 61
+            },
+            {
+              "title": "REM Sleep",
+              "type": "rem_sleep",
+              "percentage": 29,
+              "stage_time_text": "30m • 7%",
+              "stage_time": 26
+            },
+            {
+              "title": "Awake",
+              "type": "awake",
+              "percentage": 59,
+              "stage_time_text": "56m • 13%",
+              "stage_time": 45
+            }
+          ],
+          "sleep_graph": {
+            "title": "Time In Bed",
+            "data": [
+              {
+                "start": 1777858680,
+                "end": 1777859280,
+                "type": "awake",
+                "toss_turn": null
+              },
+              {
+                "start": 1777859280,
+                "end": 1777859640,
+                "type": "light_sleep",
+                "toss_turn": null
+              },
+              {
+                "start": 1777859640,
+                "end": 1777860720,
+                "type": "deep_sleep",
+                "toss_turn": null
+              },
+              {
+                "start": 1777860720,
+                "end": 1777861440,
+                "type": "light_sleep",
+                "toss_turn": 2
+              },
+              {
+                "start": 1777861440,
+                "end": 1777861740,
+                "type": "deep_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777861740,
+                "end": 1777862040,
+                "type": "awake",
+                "toss_turn": null
+              },
+              {
+                "start": 1777862040,
+                "end": 1777862340,
+                "type": "light_sleep",
+                "toss_turn": 1
+              },
+              {
+                "start": 1777862340,
+                "end": 1777862640,
+                "type": "awake",
+                "toss_turn": null
+              },
+              {
+                "start": 1777862640,
+                "end": 1777864800,
+                "type": "light_sleep",
+                "toss_turn": 2
+              },
+              {
+                "start": 1777864800,
+                "end": 1777865160,
+                "type": "rem_sleep",
+                "toss_turn": 1
+              },
+              {
+                "start": 1777865160,
+                "end": 1777865700,
+                "type": "awake",
+                "toss_turn": null
+              },
+              {
+                "start": 1777865700,
+                "end": 1777867500,
+                "type": "light_sleep",
+                "toss_turn": 2
+              },
+              {
+                "start": 1777867500,
+                "end": 1777868580,
+                "type": "deep_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777868580,
+                "end": 1777871220,
+                "type": "light_sleep",
+                "toss_turn": 5
+              },
+              {
+                "start": 1777871220,
+                "end": 1777871880,
+                "type": "rem_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777871880,
+                "end": 1777875000,
+                "type": "light_sleep",
+                "toss_turn": 8
+              },
+              {
+                "start": 1777875000,
+                "end": 1777875360,
+                "type": "rem_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777875360,
+                "end": 1777876800,
+                "type": "light_sleep",
+                "toss_turn": 1
+              },
+              {
+                "start": 1777876800,
+                "end": 1777877160,
+                "type": "rem_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777877160,
+                "end": 1777877520,
+                "type": "light_sleep",
+                "toss_turn": 1
+              },
+              {
+                "start": 1777877520,
+                "end": 1777878600,
+                "type": "awake",
+                "toss_turn": null
+              },
+              {
+                "start": 1777878600,
+                "end": 1777879320,
+                "type": "light_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777879320,
+                "end": 1777879680,
+                "type": "deep_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777879680,
+                "end": 1777880040,
+                "type": "light_sleep",
+                "toss_turn": 1
+              },
+              {
+                "start": 1777880040,
+                "end": 1777880400,
+                "type": "awake",
+                "toss_turn": null
+              },
+              {
+                "start": 1777880400,
+                "end": 1777882200,
+                "type": "light_sleep",
+                "toss_turn": 3
+              },
+              {
+                "start": 1777882200,
+                "end": 1777884360,
+                "type": "deep_sleep",
+                "toss_turn": 0
+              },
+              {
+                "start": 1777884360,
+                "end": 1777884720,
+                "type": "awake"
+              }
+            ],
+            "education_modal_deeplink": "ultrahuman://educationModal?id=sleep_stages_sleep"
+          },
+          "movement_graph": {
+            "title": "Movements",
+            "data": [
+              {
+                "timestamp": 1705291920,
+                "type": "hard"
+              },
+              {
+                "timestamp": 1705292280,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705292940,
+                "type": "hard"
+              },
+              {
+                "timestamp": 1705293240,
+                "type": "vigorous"
+              },
+              {
+                "timestamp": 1705293540,
+                "type": "vigorous"
+              },
+              {
+                "timestamp": 1705293840,
+                "type": "vigorous"
+              },
+              {
+                "timestamp": 1705295640,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705296000,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705296660,
+                "type": "hard"
+              },
+              {
+                "timestamp": 1705296900,
+                "type": "vigorous"
+              },
+              {
+                "timestamp": 1705297620,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705299780,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705300140,
+                "type": "hard"
+              },
+              {
+                "timestamp": 1705300440,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705301340,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705301700,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705303200,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705303560,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705303920,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705304280,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705305000,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705305360,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705305660,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705305840,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705306560,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705308360,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705308720,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705309080,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705309440,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705310880,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705311240,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705311600,
+                "type": "light"
+              },
+              {
+                "timestamp": 1705312320,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705312680,
+                "type": "medium"
+              },
+              {
+                "timestamp": 1705315560,
+                "type": "vigorous"
+              }
+            ]
+          },
+          "hr_graph": {
+            "title": "Heart Rate",
+            "data": [
+              {
+                "value": 40,
+                "timestamp": 1705290142
+              },
+              {
+                "value": 30,
+                "timestamp": 1705290502
+              },
+              {
+                "value": 29,
+                "timestamp": 1705290862
+              },
+              {
+                "value": 4,
+                "timestamp": 1705291222
+              },
+              {
+                "value": 85,
+                "timestamp": 1705291582
+              },
+              {
+                "value": 25,
+                "timestamp": 1705291942
+              },
+              {
+                "value": 52,
+                "timestamp": 1705292302
+              },
+              {
+                "value": 43,
+                "timestamp": 1705292662
+              },
+              {
+                "value": 36,
+                "timestamp": 1705293860
+              },
+              {
+                "value": 9,
+                "timestamp": 1705294220
+              },
+              {
+                "value": 99,
+                "timestamp": 1705294580
+              },
+              {
+                "value": 36,
+                "timestamp": 1705294940
+              },
+              {
+                "value": 45,
+                "timestamp": 1705295300
+              },
+              {
+                "value": 83,
+                "timestamp": 1705295660
+              },
+              {
+                "value": 66,
+                "timestamp": 1705296020
+              },
+              {
+                "value": 52,
+                "timestamp": 1705296380
+              },
+              {
+                "value": 87,
+                "timestamp": 1705296923
+              },
+              {
+                "value": 69,
+                "timestamp": 1705297283
+              },
+              {
+                "value": 43,
+                "timestamp": 1705297643
+              },
+              {
+                "value": 4,
+                "timestamp": 1705298003
+              },
+              {
+                "value": 15,
+                "timestamp": 1705298363
+              },
+              {
+                "value": 34,
+                "timestamp": 1705298723
+              },
+              {
+                "value": 23,
+                "timestamp": 1705299083
+              },
+              {
+                "value": 75,
+                "timestamp": 1705299443
+              },
+              {
+                "value": 34,
+                "timestamp": 1705299803
+              },
+              {
+                "value": 5,
+                "timestamp": 1705300163
+              },
+              {
+                "value": 14,
+                "timestamp": 1705300647
+              },
+              {
+                "value": 77,
+                "timestamp": 1705301007
+              },
+              {
+                "value": 56,
+                "timestamp": 1705301367
+              },
+              {
+                "value": 45,
+                "timestamp": 1705301727
+              },
+              {
+                "value": 94,
+                "timestamp": 1705302087
+              },
+              {
+                "value": 41,
+                "timestamp": 1705302447
+              },
+              {
+                "value": 56,
+                "timestamp": 1705302807
+              },
+              {
+                "value": 78,
+                "timestamp": 1705303242
+              },
+              {
+                "value": 66,
+                "timestamp": 1705303602
+              },
+              {
+                "value": 15,
+                "timestamp": 1705303962
+              },
+              {
+                "value": 50,
+                "timestamp": 1705304322
+              },
+              {
+                "value": 74,
+                "timestamp": 1705304682
+              },
+              {
+                "value": 25,
+                "timestamp": 1705305042
+              },
+              {
+                "value": 33,
+                "timestamp": 1705305402
+              },
+              {
+                "value": 6,
+                "timestamp": 1705305868
+              },
+              {
+                "value": 91,
+                "timestamp": 1705306227
+              },
+              {
+                "value": 56,
+                "timestamp": 1705306587
+              },
+              {
+                "value": 1,
+                "timestamp": 1705306947
+              },
+              {
+                "value": 67,
+                "timestamp": 1705307307
+              },
+              {
+                "value": 69,
+                "timestamp": 1705307667
+              },
+              {
+                "value": 88,
+                "timestamp": 1705308027
+              },
+              {
+                "value": 93,
+                "timestamp": 1705308387
+              },
+              {
+                "value": 95,
+                "timestamp": 1705308747
+              },
+              {
+                "value": 95,
+                "timestamp": 1705309107
+              },
+              {
+                "value": 86,
+                "timestamp": 1705309467
+              },
+              {
+                "value": 26,
+                "timestamp": 1705309827
+              },
+              {
+                "value": 47,
+                "timestamp": 1705310187
+              },
+              {
+                "value": 56,
+                "timestamp": 1705310547
+              },
+              {
+                "value": 9,
+                "timestamp": 1705310907
+              },
+              {
+                "value": 86,
+                "timestamp": 1705311267
+              },
+              {
+                "value": 43,
+                "timestamp": 1705311627
+              },
+              {
+                "value": 80,
+                "timestamp": 1705311987
+              },
+              {
+                "value": 41,
+                "timestamp": 1705312347
+              },
+              {
+                "value": 85,
+                "timestamp": 1705312707
+              },
+              {
+                "value": 16,
+                "timestamp": 1705313067
+              },
+              {
+                "value": 93,
+                "timestamp": 1705313427
+              },
+              {
+                "value": 39,
+                "timestamp": 1705313787
+              },
+              {
+                "value": 65,
+                "timestamp": 1705314147
+              },
+              {
+                "value": 40,
+                "timestamp": 1705314507
+              },
+              {
+                "value": 86,
+                "timestamp": 1705314867
+              },
+              {
+                "value": 53,
+                "timestamp": 1705315227
+              },
+              {
+                "value": 42,
+                "timestamp": 1705315587
+              }
+            ],
+            "vertical_zone": {
+              "start": 1777863740,
+              "end": 1777864460,
+              "title": "Lowest HR\nZone"
+            },
+            "lowest_hr_zone": {
+              "title": "Lowest HR Zone?",
+              "deeplink": "ultrahuman://educationModal?id=lowest_hr_zone"
+            },
+            "info_button": {
+              "title": "WHY THE GAPS?",
+              "deeplink": "ultrahuman://educationModal?id=hr_gap"
+            },
+            "unit": "BPM",
+            "gist_object": {
+              "title": "Lowest Heart Rate",
+              "detail_text": "57",
+              "detail_unit_text": "BPM",
+              "subtitle": "Average 65 BPM",
+              "avg": 52,
+              "min": 90,
+              "max": 38
+            }
+          },
+          "hrv_graph": {
+            "title": "Heart Rate Variability",
+            "data": [
+              {
+                "value": 71,
+                "timestamp": 1705290142
+              },
+              {
+                "value": 17,
+                "timestamp": 1705290502
+              },
+              {
+                "value": 25,
+                "timestamp": 1705290862
+              },
+              {
+                "value": 54,
+                "timestamp": 1705291222
+              },
+              {
+                "value": 86,
+                "timestamp": 1705291582
+              },
+              {
+                "value": 49,
+                "timestamp": 1705291942
+              },
+              {
+                "value": 87,
+                "timestamp": 1705292302
+              },
+              {
+                "value": 96,
+                "timestamp": 1705292662
+              },
+              {
+                "value": 23,
+                "timestamp": 1705293860
+              },
+              {
+                "value": 79,
+                "timestamp": 1705294220
+              },
+              {
+                "value": 73,
+                "timestamp": 1705294580
+              },
+              {
+                "value": 39,
+                "timestamp": 1705294940
+              },
+              {
+                "value": 52,
+                "timestamp": 1705295300
+              },
+              {
+                "value": 71,
+                "timestamp": 1705295660
+              },
+              {
+                "value": 1,
+                "timestamp": 1705296020
+              },
+              {
+                "value": 39,
+                "timestamp": 1705296380
+              },
+              {
+                "value": 37,
+                "timestamp": 1705296923
+              },
+              {
+                "value": 27,
+                "timestamp": 1705297283
+              },
+              {
+                "value": 56,
+                "timestamp": 1705297643
+              },
+              {
+                "value": 75,
+                "timestamp": 1705298003
+              },
+              {
+                "value": 78,
+                "timestamp": 1705298363
+              },
+              {
+                "value": 84,
+                "timestamp": 1705298723
+              },
+              {
+                "value": 42,
+                "timestamp": 1705299083
+              },
+              {
+                "value": 60,
+                "timestamp": 1705299443
+              },
+              {
+                "value": 57,
+                "timestamp": 1705299803
+              },
+              {
+                "value": 57,
+                "timestamp": 1705300163
+              },
+              {
+                "value": 87,
+                "timestamp": 1705300647
+              },
+              {
+                "value": 28,
+                "timestamp": 1705301007
+              },
+              {
+                "value": 66,
+                "timestamp": 1705301367
+              },
+              {
+                "value": 61,
+                "timestamp": 1705301727
+              },
+              {
+                "value": 95,
+                "timestamp": 1705302087
+              },
+              {
+                "value": 22,
+                "timestamp": 1705302447
+              },
+              {
+                "value": 85,
+                "timestamp": 1705302807
+              },
+              {
+                "value": 11,
+                "timestamp": 1705303242
+              },
+              {
+                "value": 37,
+                "timestamp": 1705303602
+              },
+              {
+                "value": 66,
+                "timestamp": 1705303962
+              },
+              {
+                "value": 85,
+                "timestamp": 1705304322
+              },
+              {
+                "value": 82,
+                "timestamp": 1705304682
+              },
+              {
+                "value": 80,
+                "timestamp": 1705305042
+              },
+              {
+                "value": 43,
+                "timestamp": 1705305402
+              },
+              {
+                "value": 12,
+                "timestamp": 1705305868
+              },
+              {
+                "value": 97,
+                "timestamp": 1705306227
+              },
+              {
+                "value": 31,
+                "timestamp": 1705306587
+              },
+              {
+                "value": 87,
+                "timestamp": 1705306947
+              },
+              {
+                "value": 40,
+                "timestamp": 1705307307
+              },
+              {
+                "value": 29,
+                "timestamp": 1705307667
+              },
+              {
+                "value": 26,
+                "timestamp": 1705308027
+              },
+              {
+                "value": 19,
+                "timestamp": 1705308387
+              },
+              {
+                "value": 4,
+                "timestamp": 1705308747
+              },
+              {
+                "value": 6,
+                "timestamp": 1705309107
+              },
+              {
+                "value": 32,
+                "timestamp": 1705309467
+              },
+              {
+                "value": 61,
+                "timestamp": 1705309827
+              },
+              {
+                "value": 79,
+                "timestamp": 1705310187
+              },
+              {
+                "value": 99,
+                "timestamp": 1705310547
+              },
+              {
+                "value": 10,
+                "timestamp": 1705310907
+              },
+              {
+                "value": 59,
+                "timestamp": 1705311267
+              },
+              {
+                "value": 54,
+                "timestamp": 1705311627
+              },
+              {
+                "value": 81,
+                "timestamp": 1705311987
+              },
+              {
+                "value": 74,
+                "timestamp": 1705312347
+              },
+              {
+                "value": 25,
+                "timestamp": 1705312707
+              },
+              {
+                "value": 92,
+                "timestamp": 1705313067
+              },
+              {
+                "value": 90,
+                "timestamp": 1705313427
+              },
+              {
+                "value": 50,
+                "timestamp": 1705313787
+              },
+              {
+                "value": 64,
+                "timestamp": 1705314147
+              },
+              {
+                "value": 52,
+                "timestamp": 1705314507
+              },
+              {
+                "value": 32,
+                "timestamp": 1705314867
+              },
+              {
+                "value": 19,
+                "timestamp": 1705315227
+              }
+            ],
+            "vertical_zones": [
+              {
+                "start": 1777858680,
+                "end": 1777859280,
+                "title": "",
+                "zone_color": "ffffff"
+              },
+              {
+                "start": 1777861740,
+                "end": 1777862040,
+                "title": "",
+                "zone_color": "ffffff"
+              },
+              {
+                "start": 1777862340,
+                "end": 1777862640,
+                "title": "",
+                "zone_color": "ffffff"
+              },
+              {
+                "start": 1777865160,
+                "end": 1777865700,
+                "title": "",
+                "zone_color": "ffffff"
+              },
+              {
+                "start": 1777877520,
+                "end": 1777878600,
+                "title": "",
+                "zone_color": "ffffff"
+              },
+              {
+                "start": 1777880040,
+                "end": 1777880400,
+                "title": "",
+                "zone_color": "ffffff"
+              },
+              {
+                "start": 1777884360,
+                "end": 1777884720,
+                "title": "",
+                "zone_color": "ffffff"
+              }
+            ],
+            "graph_footer": {
+              "icon": "https://aicdn.speedsize.com/3f711f28-1488-44dc-b013-5e43284ac4b0/https://public-assets.uh-static.com/sleep_hrv_graph_footer_icon.png?speedsize=hh_2688,r_inside,f_avif",
+              "icon_text": "Awake Period"
+            },
+            "zone": null,
+            "info_button": {
+              "title": "WHY THE GAPS?",
+              "deeplink": "ultrahuman://educationModal?id=hr_gap"
+            },
+            "unit": "ms",
+            "gist_object": {
+              "title": "HRV Zone",
+              "detail_text": "30-58",
+              "detail_unit_text": "ms",
+              "subtitle": "7-Day Average Baseline - 69ms",
+              "avg": 84,
+              "min": 89,
+              "max": 1
+            }
+          },
+          "temp_graph": {
+            "title": "Skin Temperature",
+            "data": [
+              {
+                "value": 89.37,
+                "timestamp": 1705290142
+              },
+              {
+                "value": 86.18,
+                "timestamp": 1705290502
+              },
+              {
+                "value": 88.66,
+                "timestamp": 1705290862
+              },
+              {
+                "value": 78.06,
+                "timestamp": 1705291222
+              },
+              {
+                "value": 22.67,
+                "timestamp": 1705291582
+              },
+              {
+                "value": 80.61,
+                "timestamp": 1705291942
+              },
+              {
+                "value": 69.9,
+                "timestamp": 1705292302
+              },
+              {
+                "value": 46.99,
+                "timestamp": 1705292662
+              },
+              {
+                "value": 56.18,
+                "timestamp": 1705293860
+              },
+              {
+                "value": 16,
+                "timestamp": 1705294220
+              },
+              {
+                "value": 46.19,
+                "timestamp": 1705294580
+              },
+              {
+                "value": 80.34,
+                "timestamp": 1705294940
+              },
+              {
+                "value": 67.09,
+                "timestamp": 1705295300
+              },
+              {
+                "value": 98.8,
+                "timestamp": 1705295660
+              },
+              {
+                "value": 59.95,
+                "timestamp": 1705296020
+              },
+              {
+                "value": 95.05,
+                "timestamp": 1705296380
+              },
+              {
+                "value": 89.25,
+                "timestamp": 1705296923
+              },
+              {
+                "value": 61.65,
+                "timestamp": 1705297283
+              },
+              {
+                "value": 72.21,
+                "timestamp": 1705297643
+              },
+              {
+                "value": 50.97,
+                "timestamp": 1705298003
+              },
+              {
+                "value": 83.23,
+                "timestamp": 1705298363
+              },
+              {
+                "value": 55.24,
+                "timestamp": 1705298723
+              },
+              {
+                "value": 89.82,
+                "timestamp": 1705299083
+              },
+              {
+                "value": 74.62,
+                "timestamp": 1705299443
+              },
+              {
+                "value": 47.99,
+                "timestamp": 1705299803
+              },
+              {
+                "value": 26.66,
+                "timestamp": 1705300163
+              },
+              {
+                "value": 25.48,
+                "timestamp": 1705300647
+              },
+              {
+                "value": 64.13,
+                "timestamp": 1705301007
+              },
+              {
+                "value": 76.82,
+                "timestamp": 1705301367
+              },
+              {
+                "value": 52.61,
+                "timestamp": 1705301727
+              },
+              {
+                "value": 63.05,
+                "timestamp": 1705302087
+              },
+              {
+                "value": 28.19,
+                "timestamp": 1705302447
+              },
+              {
+                "value": 8.67,
+                "timestamp": 1705302807
+              },
+              {
+                "value": 29.29,
+                "timestamp": 1705303242
+              },
+              {
+                "value": 27.9,
+                "timestamp": 1705303602
+              },
+              {
+                "value": 32.65,
+                "timestamp": 1705303962
+              },
+              {
+                "value": 54.48,
+                "timestamp": 1705304322
+              },
+              {
+                "value": 14.7,
+                "timestamp": 1705304682
+              },
+              {
+                "value": 23.89,
+                "timestamp": 1705305042
+              },
+              {
+                "value": 69.7,
+                "timestamp": 1705305402
+              },
+              {
+                "value": 70.94,
+                "timestamp": 1705305868
+              },
+              {
+                "value": 7.36,
+                "timestamp": 1705306227
+              },
+              {
+                "value": 41.35,
+                "timestamp": 1705306587
+              },
+              {
+                "value": 54.72,
+                "timestamp": 1705306947
+              },
+              {
+                "value": 42.16,
+                "timestamp": 1705307307
+              },
+              {
+                "value": 21.48,
+                "timestamp": 1705307667
+              },
+              {
+                "value": 42.59,
+                "timestamp": 1705308027
+              },
+              {
+                "value": 90.58,
+                "timestamp": 1705308387
+              },
+              {
+                "value": 58.82,
+                "timestamp": 1705308747
+              },
+              {
+                "value": 69.86,
+                "timestamp": 1705309107
+              },
+              {
+                "value": 85.82,
+                "timestamp": 1705309467
+              },
+              {
+                "value": 76.79,
+                "timestamp": 1705309827
+              },
+              {
+                "value": 38.66,
+                "timestamp": 1705310187
+              },
+              {
+                "value": 1.58,
+                "timestamp": 1705310547
+              },
+              {
+                "value": 35.82,
+                "timestamp": 1705310907
+              },
+              {
+                "value": 75.59,
+                "timestamp": 1705311267
+              },
+              {
+                "value": 85.49,
+                "timestamp": 1705311627
+              },
+              {
+                "value": 95.39,
+                "timestamp": 1705311987
+              },
+              {
+                "value": 42.48,
+                "timestamp": 1705312347
+              },
+              {
+                "value": 75.0,
+                "timestamp": 1705312707
+              },
+              {
+                "value": 55.07,
+                "timestamp": 1705313067
+              },
+              {
+                "value": 60.72,
+                "timestamp": 1705313427
+              },
+              {
+                "value": 22.83,
+                "timestamp": 1705313787
+              },
+              {
+                "value": 22.72,
+                "timestamp": 1705314147
+              },
+              {
+                "value": 44.15,
+                "timestamp": 1705314507
+              },
+              {
+                "value": 3.87,
+                "timestamp": 1705314867
+              },
+              {
+                "value": 34.28,
+                "timestamp": 1705315227
+              },
+              {
+                "value": 68.24,
+                "timestamp": 1705315587
+              }
+            ],
+            "info_button": {
+              "title": "WHY THE GAPS?",
+              "deeplink": "ultrahuman://educationModal?id=hr_gap"
+            },
+            "unit": null,
+            "gist_object": {
+              "title": "Skin Temperature",
+              "avg": 40.43,
+              "min": 16.5,
+              "max": 46.74
+            }
+          },
+          "respiratory_graph": null,
+          "summary": [
+            {
+              "title": "Sleep Efficiency",
+              "state": "good",
+              "state_title": "Good",
+              "score": 17,
+              "education_modal_deeplink": "ultrahuman://contributors?type=sleep_sleep_effciency_contributor&date=1777845600",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "sleep_efficiency"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "Temperature",
+              "state": "optimal",
+              "state_title": "Within Range",
+              "score": 80,
+              "education_modal_deeplink": "ultrahuman://contributors?type=sleep_temperature_deviation_contributor&date=1777845600",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "temperature"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "Restfulness",
+              "state": "warning",
+              "state_title": "Needs attention",
+              "score": 69,
+              "education_modal_deeplink": "ultrahuman://contributors?type=sleep_restfulness_factor&date=1777845600",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "restfulness"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "Consistency",
+              "state": "warning",
+              "state_title": "Needs attention",
+              "score": 2.7,
+              "education_modal_deeplink": "ultrahuman://contributors?type=sleep_consistency_contributor&date=1777845600",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "consistency"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "Total Sleep",
+              "state": "good",
+              "state_title": "Good",
+              "score": 51,
+              "education_modal_deeplink": "ultrahuman://contributors?type=sleep_total_sleep_contributor&date=1777845600",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "total_sleep"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "HR Drop",
+              "state": "optimal",
+              "state_title": "Optimal",
+              "score": 76,
+              "education_modal_deeplink": "ultrahuman://contributors?type=sleep_hr_factor&date=1777845600",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "hr_drop"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            },
+            {
+              "title": "Restorative Sleep",
+              "state": "warning",
+              "state_title": "Needs attention",
+              "score": 56.44,
+              "education_modal_deeplink": "ultrahuman://contributors?type=sleep_restoration_contributor&date=1777845600",
+              "tracking_params": [
+                {
+                  "key_name": "contributor_name",
+                  "value": "restoration_time"
+                },
+                {
+                  "key_name": "card_name",
+                  "value": "sleep_index"
+                }
+              ]
+            }
+          ],
+          "sleep_inertia_trend": {
+            "data": [
+              {
+                "timestamp": 1704758400,
+                "value": null
+              },
+              {
+                "timestamp": 1704844800,
+                "value": null
+              },
+              {
+                "timestamp": 1704931200,
+                "value": 4
+              },
+              {
+                "timestamp": 1705017600,
+                "value": 11
+              },
+              {
+                "timestamp": 1705104000,
+                "value": null
+              },
+              {
+                "timestamp": 1705190400,
+                "value": 83
+              },
+              {
+                "timestamp": 1705276800,
+                "value": null
+              }
+            ],
+            "gist_object": {
+              "title": "Morning Alertness",
+              "subtitle": "7 day average",
+              "min": 55,
+              "max": 18,
+              "detail_unit_text": "mins",
+              "detail_text": "61",
+              "avg": 60
+            },
+            "title": "7-day Morning Alertness Trend",
+            "unit": "mins",
+            "zone": {
+              "end": 30,
+              "start": 0,
+              "title": "Optimal Zone"
+            }
+          },
+          "sleep_inertia_interpretation": {
+            "header": "Morning Alertness",
+            "title": "Insufficient Data",
+            "subtitle": "We noticed gaps in your heart rate data after sleep, which prevents accurate sleep inertia computation.",
+            "educational_modal": "ultrahuman://educationModal?id=sleep_inertia_interpretation"
+          },
+          "score_trend": {
+            "day_avg": 73,
+            "week_avg": 73,
+            "month_avg": 78,
+            "year_avg": 74
+          },
+          "index_tracking_params": [
+            {
+              "key_name": "contributor_name",
+              "value": "sleep_index"
+            },
+            {
+              "key_name": "card_name",
+              "value": "sleep_index"
+            }
+          ],
+          "spo2": null,
+          "toss_turn": {
+            "title": "Tosses and turns during sleep",
+            "subtitle": "Something might have affected your sleep restfulness. Check your room temperature, humidity, noise levels and avoid things like stimulants and light exposure before sleep.",
+            "value": 24,
+            "is_beta": false,
+            "education_modal_deeplink": "ultrahuman://educationModal?id=tossing_turning"
+          },
+          "tags_section": {
+            "empty_state": {
+              "title": "Record what affected your sleep",
+              "button": {
+                "text": "Add a tag",
+                "deeplink": "ultrahuman://smart_tag_selection_screen",
+                "icon": "https://aicdn.speedsize.com/3f711f28-1488-44dc-b013-5e43284ac4b0/https://public-assets.uh-static.com/smart_tags/tag_filled_placeholder.png?speedsize=hh_2688,r_inside,f_avif"
+              }
+            }
+          },
+          "sleep_cycles": {
+            "title": "Sleep Cycles • 7",
+            "infoDeeplink": "ultrahuman://educationModal?id=sleep_cycles",
+            "cycles": [
+              {
+                "startTime": 1777858680,
+                "endTime": 1777859280,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              },
+              {
+                "startTime": 1777859280,
+                "endTime": 1777861740,
+                "cycleType": "partial",
+                "color": "#004223",
+                "icon_url": null
+              },
+              {
+                "startTime": 1777861740,
+                "endTime": 1777862040,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              },
+              {
+                "startTime": 1777862040,
+                "endTime": 1777862340,
+                "cycleType": "partial",
+                "color": "#004223",
+                "icon_url": null
+              },
+              {
+                "startTime": 1777862340,
+                "endTime": 1777862640,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              },
+              {
+                "startTime": 1777862640,
+                "endTime": 1777864800,
+                "cycleType": "complete",
+                "color": "#008A46",
+                "icon_url": "https://aicdn.speedsize.com/3f711f28-1488-44dc-b013-5e43284ac4b0/https://public-assets.uh-static.com/full_sleep_cycle_tick.png?speedsize=hh_2688,r_inside,f_avif"
+              },
+              {
+                "startTime": 1777864800,
+                "endTime": 1777865700,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              },
+              {
+                "startTime": 1777865700,
+                "endTime": 1777871580,
+                "cycleType": "complete",
+                "color": "#008A46",
+                "icon_url": "https://aicdn.speedsize.com/3f711f28-1488-44dc-b013-5e43284ac4b0/https://public-assets.uh-static.com/full_sleep_cycle_tick.png?speedsize=hh_2688,r_inside,f_avif"
+              },
+              {
+                "startTime": 1777871580,
+                "endTime": 1777871880,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              },
+              {
+                "startTime": 1777871880,
+                "endTime": 1777877520,
+                "cycleType": "complete",
+                "color": "#008A46",
+                "icon_url": "https://aicdn.speedsize.com/3f711f28-1488-44dc-b013-5e43284ac4b0/https://public-assets.uh-static.com/full_sleep_cycle_tick.png?speedsize=hh_2688,r_inside,f_avif"
+              },
+              {
+                "startTime": 1777877520,
+                "endTime": 1777878600,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              },
+              {
+                "startTime": 1777878600,
+                "endTime": 1777880040,
+                "cycleType": "partial",
+                "color": "#004223",
+                "icon_url": null
+              },
+              {
+                "startTime": 1777880040,
+                "endTime": 1777880400,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              },
+              {
+                "startTime": 1777880400,
+                "endTime": 1777884360,
+                "cycleType": "partial",
+                "color": "#004223",
+                "icon_url": null
+              },
+              {
+                "startTime": 1777884360,
+                "endTime": 1777884720,
+                "cycleType": "none",
+                "color": null,
+                "icon_url": null
+              }
+            ],
+            "legend": [
+              {
+                "title": "3 Full",
+                "color": "#008A46"
+              },
+              {
+                "title": "4 Partial",
+                "color": "#004223"
+              }
+            ]
+          },
+          "insulin_insights": {
+            "title": "Insulin × Sleep",
+            "subtitle": null,
+            "description_text": null,
+            "correlation_badge_text": null,
+            "correlation_badge_color": null,
+            "correlation_badge_icon": null,
+            "upsell": {
+              "title": "Blood Vision is not yet available in your region",
+              "subtitle": "We're working on bringing Blood Vision to more regions. In the meantime, you can upload your own blood test results to unlock insulin insights.",
+              "cta_primary": null,
+              "cta_secondary": {
+                "text": "Upload Now",
+                "deeplink": "ultrahuman://blood_vision_lite"
+              }
+            },
+            "graph_data": null,
+            "range_graphs": null,
+            "expandable_sections": [
+              {
+                "dot_color": "#0A84FF",
+                "title": "Why Insulin",
+                "content": "Insulin affects sleep architecture directly. Elevated insulin raises overnight cortisol, reduces deep sleep duration, and increases micro-arousals. Poor sleep then raises insulin further, creating a feedback loop."
+              },
+              {
+                "dot_color": "#FF9500",
+                "title": "The Link",
+                "content": "Insulin resistance disrupts sleep at a structural level. It reduces the proportion of slow-wave (deep) sleep, increases nighttime awakenings, and delays sleep onset by elevating nighttime cortisol. The effect is bidirectional: poor sleep also worsens insulin sensitivity, creating a cycle that is hard to break without addressing both."
+              },
+              {
+                "dot_color": "#BF5AF2",
+                "title": "What research shows",
+                "content": "Clinical studies demonstrate that even a single week of sleep restriction raises fasting insulin by 15 to 20% in healthy adults. Conversely, individuals with lower fasting insulin spend significantly more time in deep and REM sleep. Improving insulin sensitivity has been shown to increase slow-wave sleep duration by 15 to 30 minutes per night."
+              }
+            ]
+          },
+          "sleep_score": {
+            "score": 7
+          },
+          "total_sleep": {
+            "minutes": 34,
+            "hours": 49,
+            "remaining_minutes": 42,
+            "seconds": 28,
+            "badge": {
+              "text": "Good",
+              "type": "good"
+            }
+          },
+          "sleep_efficiency": {
+            "percentage": 59,
+            "contributor": 42
+          },
+          "time_in_bed": {
+            "minutes": 44,
+            "hours": 98,
+            "remaining_minutes": 49,
+            "badge": {
+              "text": "Optimal",
+              "type": "optimal"
+            }
+          },
+          "rem_sleep": {
+            "minutes": 36,
+            "seconds": 97,
+            "percentage": 95.12,
+            "hours": 54,
+            "remaining_minutes": 33,
+            "contributor": 83.49
+          },
+          "deep_sleep": {
+            "minutes": 61,
+            "seconds": 3,
+            "hours": 96,
+            "remaining_minutes": 70,
+            "contributor": 5.21
+          },
+          "light_sleep": {
+            "minutes": 45,
+            "seconds": 29,
+            "percentage": 84,
+            "hours": 9,
+            "remaining_minutes": 100
+          },
+          "temperature_deviation": {
+            "celsius": 37.74,
+            "contributor": 6
+          },
+          "hr_drop": null,
+          "restorative_sleep": {
+            "percentage": 97,
+            "badge": {
+              "text": "Needs attention",
+              "type": "warning"
+            }
+          },
+          "movements": {
+            "count": 4
+          },
+          "morning_alertness": {
+            "minutes": null
+          },
+          "full_sleep_cycles": {
+            "cycles": 3
+          },
+          "tosses_and_turns": {
+            "count": 32
+          },
+          "average_body_temperature": {
+            "celsius": 33.2,
+            "contributor": 3
+          }
+        }
+      },
+      {
+        "type": "glucose",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Glucose (mg/dL)",
+          "values": []
+        }
+      },
+      {
+        "type": "metabolic_score",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Metabolic Score",
+          "value": null
+        }
+      },
+      {
+        "type": "glucose_variability",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Glucose Variability (%)",
+          "value": null
+        }
+      },
+      {
+        "type": "average_glucose",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Average Glucose (mg/dL)",
+          "value": null
+        }
+      },
+      {
+        "type": "hba1c",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "HbA1c",
+          "value": null
+        }
+      },
+      {
+        "type": "time_in_target",
+        "object": {
+          "day_start_timestamp": 1705276800,
+          "title": "Time in Target (%)",
+          "value": null
+        }
+      },
+      {
+        "type": "recovery_index",
+        "object": {
+          "value": 80,
+          "title": "Recovery Index",
+          "day_start_timestamp": 1705276800
+        }
+      },
+      {
+        "type": "movement_index",
+        "object": {
+          "value": 20,
+          "title": "Movement Index",
+          "day_start_timestamp": 1705276800
+        }
+      },
+      {
+        "type": "active_minutes",
+        "object": {
+          "title": "Active Minutes",
+          "day_start_timestamp": 1705276800,
+          "value": 31
+        }
+      },
+      {
+        "type": "inactive_time",
+        "object": {
+          "title": "Inactive Time",
+          "day_start_timestamp": 1705276800,
+          "value": 17
+        }
+      },
+      {
+        "type": "weekly_active_minutes",
+        "object": {
+          "title": "Weekly Active Minutes",
+          "day_start_timestamp": 1705276800,
+          "value": 61
+        }
+      },
+      {
+        "type": "movements",
+        "object": {
+          "title": "Movements",
+          "day_start_timestamp": 1705276800,
+          "value": 86
+        }
+      },
+      {
+        "type": "morning_alertness",
+        "object": {
+          "title": "Morning Alertness",
+          "day_start_timestamp": 1705276800,
+          "value": null,
+          "unit": "minutes",
+          "status": "missing_data_interrupt"
+        }
+      },
+      {
+        "type": "vo2_max",
+        "object": {
+          "value": 15,
+          "title": "VO2 Max",
+          "day_start_timestamp": 1705276800
+        }
+      },
+      {
+        "type": "sleep_rhr",
+        "object": {
+          "value": 73,
+          "day_start_timestamp": 1705276800
+        }
+      }
+    ]
+  }
+}

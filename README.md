@@ -1,63 +1,96 @@
 # uh-sync
 
-A small idempotent CLI that pulls Ultrahuman ring data into a local
-Obsidian-style vault. Per day it writes:
+A small idempotent CLI that pulls [Ultrahuman](https://ultrahuman.com) ring and
+CGM data from the partner API into a local data directory. Stdlib-only Python
+3.11+. No external dependencies.
 
-```
-{vault}/Inbox/Health/Ultrahuman/Raw/YYYY-MM-DD-raw.json       full API payload
-{vault}/Inbox/Health/Ultrahuman/Metrics/YYYY-MM-DD-metrics.json  ~2 KB sidecar
-```
+Per day it writes:
 
-The metrics sidecar is the file you actually feed to anything downstream
-(LLM, notebook, dashboard) — it has the ~25 fields a daily writeup needs
-(sleep score, stages, contributors, RHR, HRV, recovery index, activity,
-prior-day deltas) without the 50–150 KB of raw timeseries.
-
-Stdlib-only Python 3.11+. No external dependencies.
+- `{raw_dir}/YYYY-MM-DD-raw.json` — full API payload (~50 KB)
+- `{metrics_dir}/YYYY-MM-DD-metrics.json` — small (~2 KB) sidecar with the
+  ~25 fields a daily writeup actually needs (sleep score, stages, contributors,
+  RHR, HRV, recovery index, activity, prior-day deltas, CGM if active)
 
 ## Why
 
-Pulling Ultrahuman through Claude's MCP turned out to be brittle and
-token-heavy: each day's response is ~130 KB, the MCP overflows context,
-the conversation has to grovel through tool-result files with `jq`. The
-deterministic 80% of that flow — fetch, decode timestamps to local time,
-extract a small set of fields, write the file — is just a script.
+The official Ultrahuman app is great for *looking* at your data; it's not great
+for *operating* on it. If you want to feed your sleep/recovery numbers into a
+journal, an LLM, a notebook, or a custom dashboard, you need the JSON in a
+predictable place on disk. This script gives you that: one cron line and your
+data lives beside everything else you write.
 
-## Setup
+The intermediate "metrics sidecar" exists because the raw payload is ~50 KB
+of timeseries you mostly don't want to look at. The sidecar is the small,
+structured, opinionated extract — the bit you'd actually grep, diff, or
+embed into prose.
 
-1. Get a partner-API token from Ultrahuman (Settings → Developer → tokens).
-   The free token covers ring + CGM + blood-vision scopes.
-2. Copy `.env.example` to `.env` and fill in vault path, email, and either
-   `UH_SYNC_TOKEN` or `UH_SYNC_TOKEN_FILE`.
-3. `chmod +x uh_sync.py` and (optional) symlink onto your `PATH`.
+## Install
+
+```sh
+git clone https://github.com/rishabh/uh-sync ~/tools/uh-sync
+cd ~/tools/uh-sync
+cp .env.example .env
+# fill in .env (see below)
+chmod +x uh_sync.py
+ln -s "$PWD/uh_sync.py" /usr/local/bin/uh-sync   # optional
+```
+
+Or, once published:
+
+```sh
+pipx install uh-sync
+```
+
+## Configure
+
+Set these via `.env` next to the script, or as real environment variables:
+
+| Variable | Purpose | Default |
+|---|---|---|
+| `UH_SYNC_EMAIL` | the email your Ultrahuman ring is registered to | required |
+| `UH_SYNC_TOKEN` | partner-API JWT | one of these required |
+| `UH_SYNC_TOKEN_FILE` | path to a file containing the token (regex-extracted) | |
+| `UH_SYNC_TIMEZONE` | IANA tz name, e.g. `America/New_York` | system local |
+| `UH_SYNC_RAW_DIR` | where raw JSON goes | required, OR set… |
+| `UH_SYNC_METRICS_DIR` | where the sidecar goes | …`UH_SYNC_VAULT` instead |
+| `UH_SYNC_VAULT` | shorthand: writes under `{vault}/Inbox/Health/Ultrahuman/{Raw,Metrics}` (Obsidian-friendly default) | — |
+
+### Getting a token
+
+In the Ultrahuman app: **Settings → Developer → Access Tokens**. Create one
+with whichever scopes you want (`ring`, `cgm`, `blood_vision`). Copy the JWT
+into `UH_SYNC_TOKEN`, or paste it into a markdown note and point
+`UH_SYNC_TOKEN_FILE` at that note — the script will regex-extract the first
+JWT-shaped string it finds, which is convenient if you keep credentials
+alongside other context (Obsidian, password manager export, etc.).
 
 ## Usage
 
 ```sh
-uh-sync                      # catch up missing days through today
-uh-sync --date 2026-05-07    # one specific day
-uh-sync --range A:B          # inclusive range
-uh-sync --force              # re-fetch existing
-uh-sync --dry-run            # show what would happen, no writes
-uh-sync --backfill-metrics   # rebuild sidecars from existing raw JSONs
+uh-sync                     # catch up every missing day through today
+uh-sync --date 2024-01-15
+uh-sync --range 2024-01-01:2024-01-31
+uh-sync --force             # re-fetch existing
+uh-sync --dry-run           # show what would happen
+uh-sync --backfill-metrics  # rebuild sidecars from existing raw JSONs
 ```
 
-The default flow is idempotent: today is always re-fetched (mid-day
-syncs land as `_partial: true`); past days with both raw + metrics on
-disk are skipped unless `--force`.
+The default flow is idempotent: today is always re-fetched (mid-day data lands
+as `_partial: true`); past days with both raw + metrics on disk are skipped
+unless `--force`.
 
-## What the metrics sidecar contains
+## What's in the metrics sidecar
 
 ```jsonc
 {
-  "date": "2026-05-07",
+  "date": "2024-01-15",
   "_partial": false,
   "sleep": {
     "score": 82,
-    "bedtime_start_local": "2026-05-07T01:45:00+02:00",
-    "bedtime_end_local":   "2026-05-07T12:36:00+02:00",
-    "total_sleep_minutes": 536,
-    "efficiency_pct": 82,
+    "bedtime_start_local": "2024-01-15T01:45:00+01:00",
+    "bedtime_end_local":   "2024-01-15T09:36:00+01:00",
+    "total_sleep_minutes": 451,
+    "efficiency_pct": 92,
     "stages": { "deep_sleep": {...}, "rem_sleep": {...}, ... },
     "contributors": { "Sleep Efficiency": {...}, "Restfulness": {...}, ... },
     "skin_temp_deviation_c": -0.15,
@@ -75,14 +108,22 @@ disk are skipped unless `--force`.
     "recovery_index": 84,
     "movement_index": 82,
     "vo2_max": 39,
-    "steps": 1342,
-    "active_minutes": 0,
-    "inactive_minutes": 240,
+    "steps": 8421,
+    "active_minutes": 24,
+    "inactive_minutes": 380,
     "weekly_active_minutes": 178,
     "movements": 24
   },
+  "cgm": {
+    "average_glucose": 95,
+    "glucose_variability_pct": 12,
+    "metabolic_score": 78,
+    "hba1c": 5.2,
+    "time_in_target_pct": 88,
+    "readings": { "n": 288, "avg": 95.2, "min": 64, "max": 142 }
+  },
   "deltas": {
-    "vs_date": "2026-05-06",
+    "vs_date": "2024-01-14",
     "sleep_score": 24,
     "recovery_index": 34,
     "rhr_night": -2,
@@ -92,19 +133,30 @@ disk are skipped unless `--force`.
 }
 ```
 
-Bedtime timestamps are decoded into the host machine's local timezone
-(currently hardcoded to `Europe/Berlin` — see `BERLIN` constant near the
-top of the script). DST is handled by `zoneinfo`.
+The `cgm` block is included only if the user has active CGM data for that day.
+The `deltas` block is included if metrics for the prior day are on disk.
 
-## What's deliberately out of scope
+## Coverage
 
-- **Insights markdown.** The qualitative writeup ("what went well",
-  "watch points") still wants a model. The sidecar feeds that step.
-- **Calendar event creation.** A separate concern (Google OAuth).
-  The sleep window is in the sidecar; wire it into your calendar
-  pipeline of choice.
-- **CGM / blood-vision fields.** The raw payload contains them. Add to
-  `extract_metrics` if you need them.
+| Stream | Status |
+|---|---|
+| Ring (sleep, HR, HRV, RHR, recovery, movement, steps, VO2 max, temperature) | ✓ full |
+| CGM (glucose timeseries, average, variability, hba1c, time-in-target, metabolic score) | ✓ full |
+| Blood Vision (lab biomarker tests) | ✗ — no public partner-API endpoint at the time of writing. JWTs may include `blood_vision` scope but no `/blood_vision` endpoint serves data; calls 404. If anyone has a working endpoint, please open an issue. |
+
+## Tests
+
+```sh
+pip install pytest
+pytest
+```
+
+Tests run against an anonymized fixture (`tests/fixtures/ring_day.json`) — no
+real biometric values, no real timestamps. The fixture is structurally
+identical to a real partner-API response. The anonymizer that produced it
+(`tests/anonymize.py`) is included in case you want to re-roll it from your
+own data: it shifts every Unix timestamp to a fixed reference day and
+replaces every numeric value with a deterministic pseudo-random replacement.
 
 ## License
 

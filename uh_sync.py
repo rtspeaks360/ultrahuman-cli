@@ -1,21 +1,22 @@
 #!/usr/bin/env python3
-"""uh-sync — pull Ultrahuman ring data into a local Obsidian-style vault.
+"""uh-sync — pull Ultrahuman ring + CGM data into a local data directory.
 
-Replaces the deterministic 80% of a Claude-driven sync flow: API fetch, raw
-JSON write, metrics-sidecar extraction, prior-day deltas, gap detection. An
-LLM (or a human) still handles the qualitative insights writeup.
+Replaces the deterministic 80% of an LLM-driven sync flow: API fetch, raw
+JSON write, metrics-sidecar extraction, prior-day deltas, gap detection.
 
 Configure via environment variables (a `.env` file next to this script is
 auto-loaded):
 
-    UH_SYNC_VAULT       absolute path to your vault root
-    UH_SYNC_EMAIL       the email your Ultrahuman ring is registered to
-    UH_SYNC_TOKEN       the partner-API JWT  (or...)
-    UH_SYNC_TOKEN_FILE  path to a file containing the token (regex-extracted)
-
-Inside the vault the script writes:
-    Inbox/Health/Ultrahuman/Raw/YYYY-MM-DD-raw.json       full API payload
-    Inbox/Health/Ultrahuman/Metrics/YYYY-MM-DD-metrics.json  ~2KB sidecar
+    UH_SYNC_EMAIL          email your Ultrahuman ring is registered to    (required)
+    UH_SYNC_TOKEN          partner-API JWT
+    UH_SYNC_TOKEN_FILE     path to a file containing the token (regex-extracted)
+                           — set one of TOKEN or TOKEN_FILE
+    UH_SYNC_TIMEZONE       IANA tz name for bedtime decoding              (default: system local)
+    UH_SYNC_RAW_DIR        where to write {date}-raw.json
+    UH_SYNC_METRICS_DIR    where to write {date}-metrics.json
+    UH_SYNC_VAULT          shorthand: sets RAW_DIR and METRICS_DIR under
+                           {vault}/Inbox/Health/Ultrahuman/{Raw,Metrics}
+                           (Obsidian-friendly default)
 
 Usage:
     uh-sync                       catch up missing days through today
@@ -38,8 +39,17 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 API_URL = "https://partner.ultrahuman.com/api/v1/metrics"
-BERLIN = ZoneInfo("Europe/Berlin")
 SCRIPT_DIR = Path(__file__).resolve().parent
+
+# CGM-related metric types in the partner API response
+_CGM_TYPES = {
+    "glucose",
+    "metabolic_score",
+    "glucose_variability",
+    "average_glucose",
+    "hba1c",
+    "time_in_target",
+}
 
 
 def load_dotenv(path: Path) -> None:
@@ -73,19 +83,42 @@ def resolve_token() -> str:
     text = Path(token_file).expanduser().read_text(encoding="utf-8")
     m = re.search(r"([A-Za-z0-9_\-]+\.[A-Za-z0-9_\-]+\.[A-Za-z0-9_\-]+)", text)
     if not m:
-        sys.exit(f"no JWT-looking token found in {token_file}")
+        sys.exit(f"no JWT-shaped token found in {token_file}")
     return m.group(1)
+
+
+def resolve_timezone() -> ZoneInfo:
+    name = os.environ.get("UH_SYNC_TIMEZONE")
+    if name:
+        return ZoneInfo(name)
+    # Fall back to whatever the system local timezone resolves to.
+    local = datetime.now().astimezone().tzinfo
+    if isinstance(local, ZoneInfo):
+        return local
+    return ZoneInfo("UTC")
+
+
+def resolve_dirs() -> tuple[Path, Path]:
+    raw = os.environ.get("UH_SYNC_RAW_DIR")
+    metrics = os.environ.get("UH_SYNC_METRICS_DIR")
+    if raw and metrics:
+        return Path(raw).expanduser(), Path(metrics).expanduser()
+    vault = os.environ.get("UH_SYNC_VAULT")
+    if vault:
+        base = Path(vault).expanduser() / "Inbox/Health/Ultrahuman"
+        return base / "Raw", base / "Metrics"
+    sys.exit(
+        "set UH_SYNC_VAULT or both UH_SYNC_RAW_DIR and UH_SYNC_METRICS_DIR"
+    )
 
 
 class Config:
     def __init__(self):
         load_dotenv(SCRIPT_DIR / ".env")
-        self.vault = Path(require_env("UH_SYNC_VAULT")).expanduser()
         self.email = require_env("UH_SYNC_EMAIL")
         self.token = resolve_token()
-        base = self.vault / "Inbox/Health/Ultrahuman"
-        self.raw_dir = base / "Raw"
-        self.metrics_dir = base / "Metrics"
+        self.tz = resolve_timezone()
+        self.raw_dir, self.metrics_dir = resolve_dirs()
 
 
 def fetch_day(token: str, email: str, day: date) -> dict:
@@ -104,13 +137,13 @@ def find_metric(payload: dict, type_name: str) -> dict | None:
     return None
 
 
-def to_berlin_iso(epoch: int | None) -> str | None:
+def to_local_iso(epoch: int | None, tz: ZoneInfo) -> str | None:
     if not epoch:
         return None
-    return datetime.fromtimestamp(epoch, BERLIN).isoformat()
+    return datetime.fromtimestamp(epoch, tz).isoformat()
 
 
-def stats_from_values(values: list[dict]) -> dict:
+def stats_from_values(values: list[dict] | None) -> dict:
     nums = [v["value"] for v in (values or []) if v.get("value") is not None]
     if not nums:
         return {"avg": None, "min": None, "max": None, "n": 0}
@@ -122,7 +155,35 @@ def stats_from_values(values: list[dict]) -> dict:
     }
 
 
-def extract_metrics(payload: dict, day: date, partial: bool) -> dict:
+def extract_cgm(payload: dict) -> dict | None:
+    """Pull CGM fields. Returns None if no CGM data is present for this day."""
+    glucose = find_metric(payload, "glucose") or {}
+    glucose_stats = stats_from_values(glucose.get("values"))
+
+    avg_g = (find_metric(payload, "average_glucose") or {}).get("value")
+    var_g = (find_metric(payload, "glucose_variability") or {}).get("value")
+    metabolic = (find_metric(payload, "metabolic_score") or {}).get("value")
+    hba1c = (find_metric(payload, "hba1c") or {}).get("value")
+    tit = (find_metric(payload, "time_in_target") or {}).get("value")
+
+    has_data = (
+        glucose_stats["n"] > 0
+        or any(v is not None for v in (avg_g, var_g, metabolic, hba1c, tit))
+    )
+    if not has_data:
+        return None
+
+    return {
+        "average_glucose": avg_g,
+        "glucose_variability_pct": var_g,
+        "metabolic_score": metabolic,
+        "hba1c": hba1c,
+        "time_in_target_pct": tit,
+        "readings": glucose_stats,
+    }
+
+
+def extract_metrics(payload: dict, day: date, partial: bool, tz: ZoneInfo) -> dict:
     sleep = find_metric(payload, "Sleep") or {}
 
     sleep_score = (sleep.get("sleep_score") or {}).get("score")
@@ -151,8 +212,8 @@ def extract_metrics(payload: dict, day: date, partial: bool) -> dict:
 
     hr_obj = find_metric(payload, "hr") or {}
     hrv_obj = find_metric(payload, "hrv") or {}
-    sleep_hr_stats = stats_from_values(hr_obj.get("values") or [])
-    sleep_hrv_stats = stats_from_values(hrv_obj.get("values") or [])
+    sleep_hr_stats = stats_from_values(hr_obj.get("values"))
+    sleep_hrv_stats = stats_from_values(hrv_obj.get("values"))
 
     night_rhr = (find_metric(payload, "night_rhr") or {}).get("avg")
     avg_sleep_hrv = (find_metric(payload, "avg_sleep_hrv") or {}).get("value")
@@ -173,14 +234,14 @@ def extract_metrics(payload: dict, day: date, partial: bool) -> dict:
     )
     movements = (find_metric(payload, "movements") or {}).get("value")
 
-    return {
+    out = {
         "date": day.isoformat(),
-        "fetched_at": datetime.now(BERLIN).isoformat(timespec="seconds"),
+        "fetched_at": datetime.now(tz).isoformat(timespec="seconds"),
         "_partial": partial,
         "sleep": {
             "score": sleep_score,
-            "bedtime_start_local": to_berlin_iso(sleep.get("bedtime_start")),
-            "bedtime_end_local": to_berlin_iso(sleep.get("bedtime_end")),
+            "bedtime_start_local": to_local_iso(sleep.get("bedtime_start"), tz),
+            "bedtime_end_local": to_local_iso(sleep.get("bedtime_end"), tz),
             "total_sleep_minutes": total.get("minutes"),
             "time_in_bed_minutes": tib.get("minutes"),
             "efficiency_pct": eff.get("percentage"),
@@ -208,6 +269,12 @@ def extract_metrics(payload: dict, day: date, partial: bool) -> dict:
             "movements": movements,
         },
     }
+
+    cgm = extract_cgm(payload)
+    if cgm is not None:
+        out["cgm"] = cgm
+
+    return out
 
 
 def compute_deltas(today: dict, prior: dict | None) -> dict | None:
@@ -263,7 +330,7 @@ def daterange(start: date, end: date):
 
 
 def resolve_targets(args, cfg: Config) -> list[date]:
-    today = datetime.now(BERLIN).date()
+    today = datetime.now(cfg.tz).date()
     if args.date:
         return [parse_date(args.date)]
     if args.range:
@@ -296,7 +363,7 @@ def sync_one(
         return {"date": day.isoformat(), "status": "would-fetch"}
 
     payload = fetch_day(cfg.token, cfg.email, day)
-    metrics = extract_metrics(payload, day, partial=is_today)
+    metrics = extract_metrics(payload, day, partial=is_today, tz=cfg.tz)
 
     prior_path = (
         cfg.metrics_dir / f"{(day - timedelta(days=1)).isoformat()}-metrics.json"
@@ -336,13 +403,14 @@ def fmt_summary_row(r: dict) -> str:
     bt = (s["bedtime_start_local"] or "")[11:16] or "--:--"
     wk = (s["bedtime_end_local"] or "")[11:16] or "--:--"
     partial = " *partial*" if m["_partial"] else ""
+    cgm_tag = "  cgm" if "cgm" in m else ""
     return (
         f"  {r['date']}  sleep={cell(s['score'])} "
         f"recov={cell(d['recovery_index'])} "
         f"rhr={cell(s['rhr_night'])} "
         f"hrv={cell(s['avg_sleep_hrv'])} "
         f"steps={cell(d['steps'], 5)} "
-        f"window={bt}-{wk}{partial}"
+        f"window={bt}-{wk}{partial}{cgm_tag}"
     )
 
 
@@ -360,7 +428,7 @@ def run_backfill(cfg: Config, dry: bool) -> None:
             print(f"  {day}  skip (invalid json: {e})")
             continue
 
-        metrics = extract_metrics(payload, day, partial=False)
+        metrics = extract_metrics(payload, day, partial=False, tz=cfg.tz)
         prior_path = (
             cfg.metrics_dir
             / f"{(day - timedelta(days=1)).isoformat()}-metrics.json"
@@ -400,7 +468,7 @@ def main():
     if args.backfill_metrics:
         return run_backfill(cfg, dry=args.dry_run)
 
-    today = datetime.now(BERLIN).date()
+    today = datetime.now(cfg.tz).date()
     targets = resolve_targets(args, cfg)
     if not targets:
         print("all caught up.")

@@ -1,0 +1,41 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "uh-sync"
+version = "0.1.0"
+description = "Pull Ultrahuman ring + CGM data into a local data directory."
+readme = "README.md"
+requires-python = ">=3.11"
+license = {file = "LICENSE"}
+authors = [{name = "Rishabh Thukral"}]
+keywords = ["ultrahuman", "health", "sleep", "cgm", "obsidian", "quantified-self"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: End Users/Desktop",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Utilities",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.urls]
+Homepage = "https://github.com/rishabh/uh-sync"
+Issues = "https://github.com/rishabh/uh-sync/issues"
+
+[project.scripts]
+uh-sync = "uh_sync:main"
+
+[tool.setuptools]
+py-modules = ["uh_sync"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
